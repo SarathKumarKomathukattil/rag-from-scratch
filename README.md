@@ -20,8 +20,6 @@ The answer (**93.73%**) matches the exact figure in my dissertation (Section 4.2
 
 ## Pipeline
 
-## Pipeline
-
 **PDF → Chunk → Embed → Store (CSV) → Retrieve → Augment → Generate → Answer**
 
 1. **Parse** — extract text from the PDF (PyMuPDF)
